@@ -1,1 +1,1 @@
-echo 'Hello, kornal!'
+echo 'Hello kornal!'
