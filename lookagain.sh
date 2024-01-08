@@ -1,1 +1,1 @@
-ls | cut -d "/" -f1 | cut -d "." -f1
+ls -m | cut -d "/" -f1 | cut -d "." -f1
