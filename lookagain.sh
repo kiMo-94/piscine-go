@@ -1,1 +1,1 @@
-find . -name "*.sh" | cut -c 1-2 --complement | cut -d "." -f2 --complement
+find . -name "*.sh" | cut -d "/" -f1 --complement | cut -d "." -f2 --complement
