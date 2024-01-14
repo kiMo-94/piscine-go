@@ -13,7 +13,7 @@ func IterativeFactorial(nb int) int {
 	result := 1
 	for i := 1; i <= nb; i++ {
 
-		// fmt.Println("original:", result)
+		// fmt.Println("value:", result)
 		// fmt.Println()
 		result *= i
 		// fmt.Println("i is:", i)
