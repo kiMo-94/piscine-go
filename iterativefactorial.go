@@ -1,7 +1,7 @@
 package piscine
 
 // func main() {
-// 	arg := 22
+// 	arg := 4
 // 	fmt.Println(IterativeFactorial(arg))
 // }
 
