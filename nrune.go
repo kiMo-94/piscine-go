@@ -15,6 +15,10 @@ func NRune(s string, n int) rune {
 	if n > len(sSlice) || n < 0 {
 		return 0
 	} else {
-		return sSlice[n-1]
+		if n == 0 {
+			return sSlice[n]
+		} else {
+			return sSlice[n-1]
+		}
 	}
 }
