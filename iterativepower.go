@@ -1,10 +1,10 @@
-package main
+package package
 
-import "fmt"
+// import "fmt"
 
-func main() {
-	fmt.Println(IterativePower(4, 3))
-}
+// func main() {
+// 	fmt.Println(IterativePower(4, 3))
+// }
 
 func IterativePower(nb int, power int) int {
 	result := 1
