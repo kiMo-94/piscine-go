@@ -5,7 +5,7 @@ func LastRune(s string) rune {
 	runeToPrint := ' '
 
 	for i := len(sSlice) - 1; i >= len(sSlice)-2; i-- {
-		runeToPrint = sSlice[i]
+		runeToPrint = sSlice[n-1]
 		return runeToPrint
 	}
 	return runeToPrint
