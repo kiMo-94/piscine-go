@@ -1,10 +1,8 @@
-package main
+package piscine
 
-import "fmt"
-
-func main() {
-	fmt.Println(IterativePower(0, 0))
-}
+// func main() {
+// 	fmt.Println(IterativePower(0, 0))
+// }
 
 func IterativePower(nb int, power int) int {
 	result := 1
