@@ -4,7 +4,7 @@ package piscine
 // 	fmt.Println(IterativePower(0, 0))
 // }
 
-func IterativePower(nb int, power int) int {
+func RecursivePower(nb int, power int) int {
 	result := 1
 	if power < 0 {
 		// fmt.Println("test-1")
