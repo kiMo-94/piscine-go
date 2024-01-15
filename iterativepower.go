@@ -13,7 +13,10 @@ func IterativePower(nb int, power int) int {
 		return 0
 	} else if nb == 0 {
 		// fmt.Println("test-2")
-		return 1
+		return 0
+	} else if nb == 1 {
+		// fmt.Println("test-2")
+		return nb
 	} else {
 		for i := 1; i <= power; i++ {
 			// fmt.Println("test-3")
