@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 package main
 
 import (
@@ -10,6 +11,9 @@ func main() {
 	z01.PrintRune(FirstRune("Ola!"))
 	z01.PrintRune('\n')
 }
+=======
+package piscine
+>>>>>>> e7460f65e895d2267432f40fa73f0e1494e05ae6
 
 func FirstRune(s string) rune {
 	sSlice := []rune(s)
