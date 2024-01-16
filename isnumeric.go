@@ -1,11 +1,9 @@
-package main
+package piscine
 
-import "fmt"
-
-func main() {
-	fmt.Println(IsNumeric("010203"))
-	fmt.Println(IsNumeric("01,02,03"))
-}
+// func main() {
+// 	fmt.Println(IsNumeric("010203"))
+// 	fmt.Println(IsNumeric("01,02,03"))
+// }
 
 func IsNumeric(s string) bool {
 	sSliced := []rune(s)
