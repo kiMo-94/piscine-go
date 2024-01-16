@@ -1,16 +1,24 @@
-package piscine
+package main
 
-// func main() {
-// 	fmt.Println(IsUpper("HELLO"))
-// 	fmt.Println(IsUpper("HELLO!"))
-// }
+import "fmt"
+
+func main() {
+	fmt.Println(IsUpper("HELLO"))
+	fmt.Println(IsUpper("HELLO!"))
+	fmt.Println(IsUpper("J;G>+Dh@*tP:A"))
+}
 
 func IsUpper(s string) bool {
 	sSliced := []rune(s)
+	var outcome bool
 	for i := 0; i < len(s); i++ {
-		if sSliced[i] > 64 && sSliced[i] < 91 && i == len(sSliced)-1 { // if it's outside ascii uppercase alphabet values
-			return true
+		if sSliced[i] > 64 && sSliced[i] < 91 { // if it's outside ascii uppercase alphabet values
+			// fmt.Println("letter:", string(sSliced[i]))
+			outcome = true
+		} else {
+			outcome = false
+			return outcome
 		}
 	}
-	return false
+	return outcome
 }
