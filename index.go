@@ -20,7 +20,7 @@ func Index(s string, toFind string) int {
 	toFindSliced := []rune(toFind)
 
 	if len(sSliced) < 1 || len(toFindSliced) < 1 {
-		return -1
+		return 0
 	} else {
 		for i := 0; i < len(sSliced); i++ {
 			// fmt.Println("sSliced[i] is", string(sSliced[i]))
