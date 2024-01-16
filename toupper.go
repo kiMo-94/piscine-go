@@ -13,8 +13,8 @@ func ToUpper(s string) string {
 
 	for i := 0; i < len(s); i++ {
 		// lowercase
-		if sSliced[i] > 64 && sSliced[i] < 91 { // if it's outside ascii lowercase alphabet values
-			sSliced[i] = sSliced[i] + 32
+		if sSliced[i] > 96 && sSliced[i] < 123 { // if it's outside ascii uppercase alphabet values
+			sSliced[i] = sSliced[i] - 32
 			// fmt.Println(string(sSliced[i]))
 			newStringSliced = append(newStringSliced, sSliced[i])
 		}
