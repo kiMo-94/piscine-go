@@ -18,21 +18,18 @@ package piscine
 
 // }
 
-func Index(s string, toFind string) int {
-	sSliced := []rune(s)
-	toFindSliced := []rune(toFind)
+//
 
-	if len(sSliced) < 1 || len(toFindSliced) < 1 {
+func Index(s string, toFind string) int {
+	// if toFind is an empty string
+	if toFind == "" || s == "" {
 		return 0
-	} else {
-		for i := 0; i < len(sSliced) && i < len(toFindSliced); i++ {
-			// fmt.Println("sSliced[i] is", string(sSliced[i]))
-			// fmt.Println("toFindSliced[i] is", string(toFindSliced[0]))
-			if sSliced[i] == toFindSliced[i] {
-				// fmt.Println("sSliced == toFind")
-				return i
-			}
-		}
-		return -1
 	}
+
+	for i := 0; i <= len(s)-len(toFind); i++ {
+		if s[i:i+len(toFind)] == toFind { // cut string to check for toFind inside it
+			return i
+		}
+	}
+	return -1
 }
