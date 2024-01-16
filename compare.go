@@ -75,8 +75,7 @@ func Compare(a, b string) int {
 		} else if len(aSliced) < len(bSliced) {
 			return -1
 		}
-
-		// If the lengths are also equal, the strings are equal
-		return 0
 	}
+	// If the lengths are also equal, the strings are equal
+	return 0
 }
