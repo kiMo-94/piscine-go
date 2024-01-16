@@ -7,15 +7,13 @@ if substring present >> 1index value
 if no substring >> -1
 */
 
-package main
+package piscine
 
-import "fmt"
-
-func main() {
-	fmt.Println(Index("Hello!", "l"))
-	fmt.Println(Index("Salut!", "alu"))
-	fmt.Println(Index("Ola!", "hOl"))
-}
+// func main() {
+// 	fmt.Println(Index("Hello!", "l"))
+// 	fmt.Println(Index("Salut!", "alu"))
+// 	fmt.Println(Index("Ola!", "hOl"))
+// }
 
 func Index(s string, toFind string) int {
 	sSliced := []rune(s)
