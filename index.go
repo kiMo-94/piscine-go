@@ -14,6 +14,8 @@ package piscine
 // 	fmt.Println(Index("Salut!", "alu"))
 // 	fmt.Println(Index("Ola!", "hOl"))
 // 	fmt.Println(Index("!*£&^£$£##'[]][]", ""))
+// 	fmt.Println(Index("pu\"j{4\"v0K=2J", "vDn9cx($v=_!g"))
+
 // }
 
 func Index(s string, toFind string) int {
@@ -23,10 +25,10 @@ func Index(s string, toFind string) int {
 	if len(sSliced) < 1 || len(toFindSliced) < 1 {
 		return 0
 	} else {
-		for i := 0; i < len(sSliced); i++ {
+		for i := 0; i < len(sSliced) && i < len(toFindSliced); i++ {
 			// fmt.Println("sSliced[i] is", string(sSliced[i]))
 			// fmt.Println("toFindSliced[i] is", string(toFindSliced[0]))
-			if sSliced[i] == toFindSliced[0] {
+			if sSliced[i] == toFindSliced[i] {
 				// fmt.Println("sSliced == toFind")
 				return i
 			}
