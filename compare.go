@@ -60,22 +60,21 @@ func Compare(a, b string) int {
 	bSliced := []rune(b)
 
 	for i := 0; i < len(aSliced) && i < len(bSliced); i++ {
-		for i := 0; i < len(aSliced) && i < len(bSliced); i++ {
-			// comparing ascii values
-			if aSliced[i] > bSliced[i] {
-				return 1
-			} else if aSliced[i] < bSliced[i] {
-				return -1
-			}
-		} // if not returned 1 or -1, the letters are equal
-
-		// If the loop completes, check the lengths of aSliced and bSliced
-		if len(aSliced) > len(bSliced) {
-			return 1 // if a is longer at that point, it means it's greater
-		} else if len(aSliced) < len(bSliced) {
+		// comparing ascii values
+		if aSliced[i] > bSliced[i] {
+			return 1
+		} else if aSliced[i] < bSliced[i] {
 			return -1
 		}
+	} // if not returned 1 or -1, the letters are equal
+
+	// If the loop completes, check the lengths of aSliced and bSliced
+	if len(aSliced) > len(bSliced) {
+		return 1 // if a is longer at that point, it means it's greater
+	} else if len(aSliced) < len(bSliced) {
+		return -1
 	}
+
 	// If the lengths are also equal, the strings are equal
 	return 0
 }
