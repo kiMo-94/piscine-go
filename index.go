@@ -19,13 +19,17 @@ func Index(s string, toFind string) int {
 	sSliced := []rune(s)
 	toFindSliced := []rune(toFind)
 
-	for i := 0; i < len(sSliced); i++ {
-		// fmt.Println("sSliced[i] is", string(sSliced[i]))
-		// fmt.Println("toFindSliced[i] is", string(toFindSliced[0]))
-		if sSliced[i] == toFindSliced[0] {
-			// fmt.Println("sSliced == toFind")
-			return i
+	if len(sSliced) < 1 || len(toFindSliced) < 1 {
+		return -1
+	} else {
+		for i := 0; i < len(sSliced); i++ {
+			// fmt.Println("sSliced[i] is", string(sSliced[i]))
+			// fmt.Println("toFindSliced[i] is", string(toFindSliced[0]))
+			if sSliced[i] == toFindSliced[0] {
+				// fmt.Println("sSliced == toFind")
+				return i
+			}
 		}
+		return -1
 	}
-	return -1
 }
