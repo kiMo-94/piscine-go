@@ -1,11 +1,9 @@
-package main
+package piscine
 
-import "fmt"
-
-func main() {
-	fmt.Println(IsPrintable("Hello"))
-	fmt.Println(IsPrintable("Hello\n"))
-}
+// func main() {
+// 	fmt.Println(IsPrintable("Hello"))
+// 	fmt.Println(IsPrintable("Hello\n"))
+// }
 
 func IsPrintable(s string) bool {
 	sSliced := []rune(s)
