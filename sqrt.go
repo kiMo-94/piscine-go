@@ -1,13 +1,4 @@
-package main
-
-import (
-	"fmt"
-)
-
-func main() {
-	fmt.Println(Sqrt(4))
-	fmt.Println(Sqrt(3))
-}
+package piscine
 
 func Sqrt(nb int) int {
 	root := 1
