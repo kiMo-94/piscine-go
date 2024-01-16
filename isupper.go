@@ -1,12 +1,10 @@
-package main
+package piscine
 
-import "fmt"
-
-func main() {
-	fmt.Println(IsUpper("HELLO"))
-	fmt.Println(IsUpper("HELLO!"))
-	fmt.Println(IsUpper("J;G>+Dh@*tP:A"))
-}
+// func main() {
+// 	fmt.Println(IsUpper("HELLO"))
+// 	fmt.Println(IsUpper("HELLO!"))
+// 	fmt.Println(IsUpper("J;G>+Dh@*tP:A"))
+// }
 
 func IsUpper(s string) bool {
 	sSliced := []rune(s)
