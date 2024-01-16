@@ -2,7 +2,7 @@ package piscine
 
 func Sqrt(nb int) int {
 	root := 1
-	for root*root <= nb { // loops going as long as root*root is less than nb
+	for root*root <= nb { // loop is going as long as root*root is less than nb
 		if root*root == nb { // when reached, return root
 			return root
 		}
