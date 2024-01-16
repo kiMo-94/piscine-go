@@ -27,10 +27,6 @@ Example
 Z : A  >>   1			also: 	Z (90) : A (65) 	a (97) : A (65) >>		if first is bigger > 1
 W : W  >>   0
 A : Z  >>  -1			also: 	A (65) : Z (90) 	A (65) : a (97)			if second is bigger > -1
-Example
-Z : A  >>   1			also: 	Z (90) : A (65) 	a (97) : A (65) >>		if first is bigger > 1
-W : W  >>   0
-A : Z  >>  -1			also: 	A (65) : Z (90) 	A (65) : a (97)			if second is bigger > -1
 
 Equation
 	if a > b	return 1		if var1[i] > var2[i]
@@ -38,20 +34,11 @@ Equation
 	if a == b	return 0		if var1[i] == var2[i]
 
 How to:
-Equation
-	if a > b	return 1		if var1[i] > var2[i]
-	if a < b	return -1		if var1[i] < var2[i]
-	if a == b	return 0		if var1[i] == var2[i]
 
-How to:
-
-convert strings into slices
 convert strings into slices
 assign slice to a stringSliced var
-create a loop that goes thgrough each letter of each string as long as there are letters
 the loop should go for as long as (len(var1) && len(var2))
 create a loop that goes thgrough each letter of each string as long as there are letters
-the loop should go for as long as (len(var1) && len(var2))
 	inside a loop, compare two letters
 		if a > b	return 1		if var1[i] > var2[i]
 		if a < b	return -1		if var1[i] < var2[i]
@@ -62,14 +49,8 @@ after loop, at this point, the letters are the same in both strings. whichever i
 		if a < b	return -1		if len(var1) < len(var2)
 
 if matching strings from the loop are the same length, return 0
-*/
 		if a > b	return 1		if var1[i] > var2[i]
 		if a < b	return -1		if var1[i] < var2[i]
-
-after loop, at this point, the letters are the same in both strings. whichever is a longer string, has greater ascii value
-	compare length of both strings
-		if a > b	return 1		if len(var1) > len(var2)
-		if a < b	return -1		if len(var1) < len(var2)
 
 if matching strings from the loop are the same length, return 0
 */
