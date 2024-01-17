@@ -1,8 +1,10 @@
-package piscine
+package main
 
-// func main() {
-// 	fmt.Println(ToLower("Hello! How are you?"))
-// }
+import "fmt"
+
+func main() {
+	fmt.Println(ToLower("Hello! How are you?"))
+}
 
 func ToLower(s string) string {
 	sSliced := []rune(s)

@@ -3,7 +3,7 @@ The Index() function returns the index value of the first
 occurrence of a substring in the original string,
 otherwise it returns -1 if the substring is not present in the original string.
 
-if substring present >> 1index value
+if substring present >> index value
 if no substring >> -1
 */
 
@@ -27,7 +27,7 @@ func Index(s string, toFind string) int {
 	}
 
 	for i := 0; i <= len(s)-len(toFind); i++ {
-		if s[i:i+len(toFind)] == toFind { // cut string to check for toFind inside it
+		if s[i:i+len(toFind)] == toFind { // slices the string to check for toFind inside it
 			return i
 		}
 	}
