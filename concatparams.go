@@ -11,7 +11,12 @@ func ConcatParams(args []string) string {
 
 	for i := 0; i < len(args); i++ {
 		newString += args[i]
-		newString += nextLine
+		if i != len(args)-1 {
+			newString += nextLine
+		} else {
+			break
+		}
+
 	}
 	return newString
 	// fmt.Println(newRunes)
