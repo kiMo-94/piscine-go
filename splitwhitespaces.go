@@ -1,12 +1,8 @@
-package main
+package piscine
 
-import (
-	"fmt"
-)
-
-func main() {
-	fmt.Printf("%#v\n", SplitWhiteSpaces("Hello how are you?"))
-}
+// func main() {
+// 	fmt.Printf("%#v\n", SplitWhiteSpaces("Hello how are you?"))
+// }
 
 func SplitWhiteSpaces(s string) []string {
 	var sSlice []string
