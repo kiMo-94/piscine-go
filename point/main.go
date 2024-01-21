@@ -21,7 +21,8 @@ func main() {
 
 	message1 := "x = "
 	message2 := ", y = "
-	finalMessage := message1 + intToString(points.x) + message2 + intToString(points.y)
+	message3 := "\n"
+	finalMessage := message1 + intToString(points.x) + message2 + intToString(points.y) + message3
 
 	for _, char := range finalMessage {
 		z01.PrintRune(char)
@@ -41,7 +42,6 @@ func intToString(nb int) string {
 	for i := len(result1) - 1; i >= 0; i-- {
 		result2 += string(result1[i])
 	}
-	result2 += "\n"
 	return result2
 }
 
