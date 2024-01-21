@@ -1,6 +1,8 @@
 package main
 
-import "fmt"
+import (
+	"github.com/01-edu/z01"
+)
 
 func setPoint(ptr *point) {
 	ptr.x = 42
@@ -17,7 +19,29 @@ func main() {
 
 	setPoint(&points)
 
-	fmt.Printf("x = %d, y = %d\n", points.x, points.y)
+	message1 := "x = "
+	message2 := ", y = "
+	finalMessage := message1 + intToString(points.x) + message2 + intToString(points.y)
+
+	for _, char := range finalMessage {
+		z01.PrintRune(char)
+	}
+}
+
+func intToString(nb int) string {
+	result1 := ""
+	result2 := ""
+	if nb < 0 {
+		return ""
+	}
+	for nb > 0 {
+		result1 += string('0' + (nb % 10))
+		nb /= 10
+	}
+	for i := len(result1) - 1; i >= 0; i-- {
+		result2 += string(result1[i])
+	}
+	return result2
 }
 
 /*
