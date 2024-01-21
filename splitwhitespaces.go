@@ -2,6 +2,8 @@ package piscine
 
 // func main() {
 // 	fmt.Printf("%#v\n", SplitWhiteSpaces("Hello how are you?"))
+// 	fmt.Printf("%#v\n", SplitWhiteSpaces(":RSEdPeQy}a ` qmmm.yu%)15u% z)6m]EWHKf  f xTJ/]BJM2k{BL K_z6\\Nuj]?L\\s >'YT^?du\\}Ge= 3fw\"V[E>~'f1R *sk(NmF1c?1r1"))
+// 	// []string{":RSEdPeQy}a", "`", "qmmm.yu%)15u%", "z)6m]EWHKf", "f", "xTJ/]BJM2k{BL", "K_z6\\Nuj]?L\\s", ">'YT^?du\\}Ge=", "3fw\"V[E>~'f1R", "*sk(NmF1c?1r1"}
 // }
 
 func SplitWhiteSpaces(s string) []string {
@@ -10,7 +12,7 @@ func SplitWhiteSpaces(s string) []string {
 	var wordCounter int = 0
 
 	for index, char := range s {
-		if index == 0 || nextWord == true {
+		if (index == 0 || nextWord == true) && !(string(char) == " ") {
 			sSlice = append(sSlice, string(char))
 			wordCounter++
 			nextWord = false
