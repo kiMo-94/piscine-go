@@ -41,6 +41,7 @@ func intToString(nb int) string {
 	for i := len(result1) - 1; i >= 0; i-- {
 		result2 += string(result1[i])
 	}
+	result += "\n"
 	return result2
 }
 
