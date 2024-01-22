@@ -20,7 +20,7 @@ func Map(f func(int) bool, a []int) []bool {
 	return boolArray
 }
 
-var i int = 2
+// var i int = 2
 
 // func IsPrime(nb int) bool {
 
