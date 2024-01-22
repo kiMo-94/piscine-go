@@ -11,6 +11,7 @@ func main() {
 
 	if len(args) == 0 {
 		fmt.Println("File name missing")
+		return
 	} else if len(args) > 1 {
 		fmt.Println("Too many arguments")
 	} else if err != nil {
