@@ -21,7 +21,7 @@ func main() {
 	arr := make([]byte, 34)
 
 	file.Read(arr)
-	fmt.Println(string(arr))
+	// fmt.Println(string(arr))
 }
 
 /*
