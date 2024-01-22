@@ -14,14 +14,16 @@ func main() {
 		return
 	} else if len(args) > 1 {
 		fmt.Println("Too many arguments")
+		return
 	} else if err != nil {
 		fmt.Printf("The mistake is: %v\n", err.Error())
+		return
 	}
 
-	arr := make([]byte, 34)
+	arr := make([]byte, 15)
 
 	file.Read(arr)
-	// fmt.Println(string(arr))
+	fmt.Printf(string(arr))
 }
 
 /*
