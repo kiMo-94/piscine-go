@@ -1,9 +1,5 @@
 package piscine
 
-import (
-	"fmt"
-)
-
 // func main() {
 // 	a := []int{1, 2, 3, 4, 5, 6}
 // 	result := Map(IsPrime, a)
@@ -15,7 +11,7 @@ func Map(f func(int) bool, a []int) []bool {
 
 	for i := 0; i <= len(a)-1; i++ {
 		boolArray = append(boolArray, f(a[i]))
-		fmt.Println(boolArray)
+		// fmt.Println(boolArray)
 	}
 	return boolArray
 }
