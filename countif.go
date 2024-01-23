@@ -10,7 +10,7 @@ package piscine
 // }
 
 func CountIf(f func(string) bool, tab []string) int {
-	str1 := Any(IsNumeric, tab)
+	str1 := Any(f, tab)
 	counter := 0
 	if str1 == true {
 		for _, str2 := range tab {
