@@ -33,5 +33,5 @@ func CountIf(f func(string) bool, tab []string) int {
 	}
 	return counter
 	// }
-	return counter
+	// return counter
 }
