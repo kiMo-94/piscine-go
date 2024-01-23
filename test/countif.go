@@ -1,5 +1,7 @@
 package piscine
 
+// package main
+
 // func main() {
 // 	tab1 := []string{"Hello", "how", "are", "you"}
 // 	tab2 := []string{"This", "1", "is", "4", "you"}
@@ -21,17 +23,12 @@ package piscine
 // }
 
 func CountIf(f func(string) bool, tab []string) int {
-	// isTrue := piscine.Any(f, tab)
 	counter := 0
-	// if isTrue {
 	for i := 0; i < len(tab); i++ {
-		// counter = index + 1
 		if f(tab[i]) {
 			// fmt.Printf("string is: %v\n", tab[i])
 			counter++
 		}
 	}
 	return counter
-	// }
-	// return counter
 }
