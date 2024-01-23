@@ -28,22 +28,22 @@ func CountIf(f func(string) bool, tab []string) int {
 	return 0
 }
 
-func Any(f func(string) bool, a []string) bool {
-	var boolArray []bool
-	// var result bool
+// func Any(f func(string) bool, a []string) bool {
+// 	var boolArray []bool
+// 	// var result bool
 
-	for i := 0; i <= len(a)-1; i++ {
-		boolArray = append(boolArray, f(a[i]))
-		// fmt.Println(boolArray)
-	}
+// 	for i := 0; i <= len(a)-1; i++ {
+// 		boolArray = append(boolArray, f(a[i]))
+// 		// fmt.Println(boolArray)
+// 	}
 
-	for _, value := range boolArray {
-		if value == true {
-			return true
-		}
-	}
-	return false
-}
+// 	for _, value := range boolArray {
+// 		if value == true {
+// 			return true
+// 		}
+// 	}
+// 	return false
+// }
 
 // func IsNumeric(s string) bool {
 // 	sSliced := []rune(s)
