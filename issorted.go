@@ -1,29 +1,29 @@
-// package piscine
+package piscine
 
-package main
+// package main
 
-import (
-	"fmt"
-)
+// import (
+// 	"fmt"
+// )
 
-func main() {
-	a1 := []int{0, 1, 2, 3, 4, 5}
-	a2 := []int{0, 2, 1, 3}
-	a3 := []int{930896, 773700, 755497, 689745, 380843, -369911, -594973, -923478}
+// func main() {
+// 	a1 := []int{0, 1, 2, 3, 4, 5}
+// 	a2 := []int{0, 2, 1, 3}
+// 	a3 := []int{930896, 773700, 755497, 689745, 380843, -369911, -594973, -923478}
 
-	result1 := IsSorted(f, a1)
-	result2 := IsSorted(f, a2)
-	result3 := IsSorted(f, a3)
+// 	result1 := IsSorted(f, a1)
+// 	result2 := IsSorted(f, a2)
+// 	result3 := IsSorted(f, a3)
 
-	// highestNum := piscine.IterativeFactorial(19)
+// 	// highestNum := piscine.IterativeFactorial(19)
 
-	fmt.Println(result1)
-	fmt.Println(result2)
-	fmt.Println(result3)
-	// fmt.Println()
-	// fmt.Println(highestNum)
+// 	fmt.Println(result1)
+// 	fmt.Println(result2)
+// 	fmt.Println(result3)
+// 	// fmt.Println()
+// 	// fmt.Println(highestNum)
 
-}
+// }
 
 func f(a, b int) int {
 	return a - b
@@ -31,7 +31,6 @@ func f(a, b int) int {
 
 func IsSorted(f func(a, b int) int, a []int) bool {
 	for i := 0; i < len(a)-1; i++ {
-						{0, 2, 1, 3}
 		//													a1 := []int{0, 1, 2, 3, 4, 5}
 		//													a2 := []int{0, 2, 1, 3}
 		// if a > b	return 1 (positive)		4 3 2 1			a3 := []int{930896, 773700, 755497, 689745, 380843, -369911, -594973, -923478}
