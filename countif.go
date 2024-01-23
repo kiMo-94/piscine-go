@@ -1,17 +1,13 @@
-package main
+package piscine
 
-import (
-	"fmt"
-)
-
-func main() {
-	tab1 := []string{"Hello", "how", "are", "you"}
-	tab2 := []string{"This", "1", "is", "4", "you"}
-	answer1 := CountIf(IsNumeric, tab1)
-	answer2 := CountIf(IsNumeric, tab2)
-	fmt.Println(answer1)
-	fmt.Println(answer2)
-}
+// func main() {
+// 	tab1 := []string{"Hello", "how", "are", "you"}
+// 	tab2 := []string{"This", "1", "is", "4", "you"}
+// 	answer1 := CountIf(IsNumeric, tab1)
+// 	answer2 := CountIf(IsNumeric, tab2)
+// 	fmt.Println(answer1)
+// 	fmt.Println(answer2)
+// }
 
 func CountIf(f func(string) bool, tab []string) int {
 	str1 := Any(IsNumeric, tab)
@@ -49,23 +45,23 @@ func Any(f func(string) bool, a []string) bool {
 	return false
 }
 
-func IsNumeric(s string) bool {
-	sSliced := []rune(s)
-	var trueBool int = 0
-	if s == "" {
-		return false
-	}
+// func IsNumeric(s string) bool {
+// 	sSliced := []rune(s)
+// 	var trueBool int = 0
+// 	if s == "" {
+// 		return false
+// 	}
 
-	for _, char := range sSliced {
-		if char > 47 && char < 58 {
-			// fmt.Println(char)
-			trueBool += 1
-		}
-	}
+// 	for _, char := range sSliced {
+// 		if char > 47 && char < 58 {
+// 			// fmt.Println(char)
+// 			trueBool += 1
+// 		}
+// 	}
 
-	if trueBool > 0 {
-		trueBool = 0
-		return true
-	}
-	return false
-}
+// 	if trueBool > 0 {
+// 		trueBool = 0
+// 		return true
+// 	}
+// 	return false
+// }
