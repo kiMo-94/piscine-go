@@ -12,16 +12,19 @@ package piscine
 func CountIf(f func(string) bool, tab []string) int {
 	str1 := Any(f, tab)
 	counter := 0
-	if str1 == true {
+	isNum := true
+	if str1 {
 		for _, str2 := range tab {
 			for _, char := range str2 {
-				if char > 47 && char < 58 {
+				if char > 47 && char < 58 && isNum {
 					counter++
+					isNum = false
 					// fmt.Printf("string is: %v\n", str2)
 					// fmt.Printf("char in string is: %v\n", char)
 					// fmt.Printf("counter is: %v\n", counter)
 				}
 			}
+			isNum = true
 		}
 		return counter
 	}
