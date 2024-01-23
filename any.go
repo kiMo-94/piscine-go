@@ -28,26 +28,26 @@ func Any(f func(string) bool, a []string) bool {
 	return false
 }
 
-func IsNumeric(s string) bool {
-	sSliced := []rune(s)
-	var trueBool int = 0
-	if s == "" {
-		return false
-	}
+// func IsNumeric(s string) bool {
+// 	sSliced := []rune(s)
+// 	var trueBool int = 0
+// 	if s == "" {
+// 		return false
+// 	}
 
-	for _, char := range sSliced {
-		if char > 47 && char < 58 {
-			// fmt.Println(char)
-			trueBool += 1
-		}
-	}
+// 	for _, char := range sSliced {
+// 		if char > 47 && char < 58 {
+// 			// fmt.Println(char)
+// 			trueBool += 1
+// 		}
+// 	}
 
-	if trueBool > 0 {
-		trueBool = 0
-		return true
-	}
-	return false
-}
+// 	if trueBool > 0 {
+// 		trueBool = 0
+// 		return true
+// 	}
+// 	return false
+// }
 
 // var i int = 2
 
