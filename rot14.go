@@ -1,20 +1,18 @@
-package main
+package piscine
 
-import "github.com/01-edu/z01"
+// func main() {
+// 	result := Rot14("Hello! How are You?")
+// 	result2 := Rot14("45TolN6uJkwrm")
 
-func main() {
-	result := Rot14("Hello! How are You?")
-	result2 := Rot14("45TolN6uJkwrm")
-
-	for _, r := range result {
-		z01.PrintRune(r)
-	}
-	z01.PrintRune('\n')
-	for _, r := range result2 {
-		z01.PrintRune(r)
-	}
-	z01.PrintRune('\n')
-}
+// 	for _, r := range result {
+// 		z01.PrintRune(r)
+// 	}
+// 	z01.PrintRune('\n')
+// 	for _, r := range result2 {
+// 		z01.PrintRune(r)
+// 	}
+// 	z01.PrintRune('\n')
+// }
 
 func Rot14(s string) string {
 	result := ""
