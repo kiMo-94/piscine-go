@@ -1,6 +1,6 @@
 package piscine
 
-import "fmt"
+// import "fmt"
 
 // func main() {
 // 	a := []int{1, 2, 3, 4, 5, 6}
@@ -21,7 +21,7 @@ func Map(f func(int) bool, a []int) []bool {
 var i int = 2
 
 func IsPrime(nb int) bool {
-	fmt.Printf("i is: %v\n", i)
+	// fmt.Printf("i is: %v\n", i)
 	// corner cases
 	if nb == 0 || nb == 1 {
 		i = 2
