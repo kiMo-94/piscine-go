@@ -21,7 +21,7 @@ func Any(f func(string) bool, a []string) bool {
 	}
 
 	for _, value := range boolArray {
-		if value == true {
+		if value {
 			return true
 		}
 	}
