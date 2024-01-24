@@ -9,7 +9,7 @@ package piscine
 func SplitWhiteSpaces(s string) []string {
 	var sSlice []string
 	var nextWord bool = false
-	var wordCounter int = 0
+	wordCounter := 0
 
 	for index, char := range s {
 		if (index == 0 || nextWord == true) && !(string(char) == " ") {
