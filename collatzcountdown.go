@@ -18,7 +18,7 @@ Starting with 6:
 
 // func main() {
 // 	// steps := CollatzCountdown(12)
-// 	steps1 := CollatzCountdown(9)
+// 	steps1 := CollatzCountdown(7)
 // 	// fmt.Println(steps)
 // 	fmt.Println(steps1)
 // }
