@@ -24,7 +24,7 @@ import (
 func main() {
 	args := os.Args[1:]
 	arr := []int{}
-	if len(os.Args) > 1 {
+	if len(os.Args) > 2 {
 		return
 	}
 	for _, arg := range args {
