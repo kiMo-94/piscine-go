@@ -17,10 +17,15 @@ Starting with 6:
 // )
 
 // func main() {
-// 	// steps := CollatzCountdown(12)
-// 	steps1 := CollatzCountdown(7)
-// 	// fmt.Println(steps)
+// 	steps := CollatzCountdown(12)
+// 	steps1 := CollatzCountdown(9)
+// 	steps2 := CollatzCountdown(3)
+// 	steps3 := CollatzCountdown(17)
+
+// 	fmt.Println(steps)
 // 	fmt.Println(steps1)
+// 	fmt.Println(steps2)
+// 	fmt.Println(steps3)
 // }
 
 package piscine
@@ -29,16 +34,22 @@ var counter int = 0
 
 // 12 > 6 > 3 > 10 > 5 > 16 > 8 > 4 > 2 > 1
 func CollatzCountdown(start int) int {
+	var newCounter int = 0
 	if start == 1 {
-		return counter
+		newCounter = counter
+		counter = 0
+		return newCounter
 	} else if start <= 0 {
 		return -1
 	}
 	counter++
 	if start%2 == 0 {
+		// fmt.Printf("----counter is: %v\n", counter)
 		// fmt.Printf("----int is: %v\n", start/2)
+
 		return CollatzCountdown((start / 2))
 	} else if start%2 == 1 {
+		// fmt.Printf("counter is: %v\n", counter)
 		// fmt.Printf("int is: %v\n", start*3+1)
 		return CollatzCountdown((start * 3) + 1)
 	}
