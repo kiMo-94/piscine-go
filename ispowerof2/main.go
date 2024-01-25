@@ -41,7 +41,7 @@ func IsPowerOf2(arr []int) {
 			// fmt.Printf("arr[i] is: %v\n", arr[0])
 			z01.PrintRune(char)
 		}
-		z01.PrintRune('\n')
+		// z01.PrintRune('\n')
 	}
 	for arr[0] > 1 {
 
@@ -63,7 +63,7 @@ func IsPowerOf2(arr []int) {
 				// fmt.Printf("arr[i] is: %v\n", arr[0])
 				z01.PrintRune(char)
 			}
-			z01.PrintRune('\n')
+			// z01.PrintRune('\n')
 		}
 
 	}
