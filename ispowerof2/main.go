@@ -49,6 +49,7 @@ func IsPowerOf2(arr []int) {
 		} else {
 			// fmt.Printf("test2\n")
 			printRunes(boolF)
+			z01.PrintRune('\n')
 			break
 		}
 		if arr[0] == 1 {
