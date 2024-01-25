@@ -37,10 +37,7 @@ func main() {
 func IsPowerOf2(arr []int) {
 	boolT, boolF := "true", "false"
 	if arr[0] == 1 {
-		for _, char := range boolT {
-			// fmt.Printf("arr[i] is: %v\n", arr[0])
-			z01.PrintRune(char)
-		}
+		printRunes(boolT)
 		// z01.PrintRune('\n')
 	}
 	for arr[0] > 1 {
@@ -51,21 +48,21 @@ func IsPowerOf2(arr []int) {
 			// fmt.Printf("arr[0] is: %v\n", arr[0])
 		} else {
 			// fmt.Printf("test2\n")
-			for _, char := range boolF {
-				// fmt.Printf("arr[i] is: %v\n", arr[0])
-				z01.PrintRune(char)
-			}
+			printRunes(boolF)
 			break
 		}
 		if arr[0] == 1 {
 			// fmt.Printf("test3\n")
-			for _, char := range boolT {
-				// fmt.Printf("arr[i] is: %v\n", arr[0])
-				z01.PrintRune(char)
-			}
-			// z01.PrintRune('\n')
+			printRunes(boolT)
 		}
 
+	}
+}
+
+func printRunes(s string) {
+	for _, char := range s {
+		// fmt.Printf("arr[i] is: %v\n", arr[0])
+		z01.PrintRune(char)
 	}
 }
 
