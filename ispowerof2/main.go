@@ -24,6 +24,9 @@ import (
 func main() {
 	args := os.Args[1:]
 	arr := []int{}
+	if len(os.Args) > 1 {
+		return
+	}
 	for _, arg := range args {
 		// fmt.Printf("arg is: %v", arg)
 		abc, _ := strconv.Atoi(arg)
@@ -49,7 +52,6 @@ func IsPowerOf2(arr []int) {
 		} else {
 			// fmt.Printf("test2\n")
 			printRunes(boolF)
-			z01.PrintRune('\n')
 			break
 		}
 		if arr[0] == 1 {
