@@ -9,6 +9,7 @@ package piscine
 // 	// Abort(1891136648499304799, -809260274735471131, -241621129180370117, -885702783003011086, -7678783938137608034) == -241621129180370117 instead of -809260274735471131
 // }
 
+// Median
 func Abort(a, b, c, d, e int) int {
 	arr := []int{a, b, c, d, e}
 	var medianFinal int
