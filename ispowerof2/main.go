@@ -38,7 +38,7 @@ func IsPowerOf2(arr []int) {
 	boolT, boolF := "true", "false"
 	if arr[0] == 1 {
 		printRunes(boolT)
-		// z01.PrintRune('\n')
+		z01.PrintRune('\n')
 	}
 	for arr[0] > 1 {
 
