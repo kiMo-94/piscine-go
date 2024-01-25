@@ -1,5 +1,7 @@
 package piscine
 
+// import "fmt"
+
 // func main() {
 // 	middle := Abort(2, 3, 8, 5, 7)
 // 	fmt.Println(middle)
@@ -9,8 +11,6 @@ package piscine
 
 func Abort(a, b, c, d, e int) int {
 	arr := []int{a, b, c, d, e}
-	medianA := 0
-	medianB := 0
 	var medianFinal int
 
 	// fmt.Printf("Not sorted")
@@ -24,11 +24,9 @@ func Abort(a, b, c, d, e int) int {
 	}
 	// fmt.Printf("Sorted!")
 	for i := 0; i < len(arr); i++ {
-		if len(arr)-1%2 == 0 && i == (len(arr)-1)/2 {
-			medianA = arr[i]
-			medianB = arr[i+1]
-			medianFinal = medianA + medianB
-		} else if len(arr)-1%2 != 0 && i == (len(arr)-1)/2 {
+		if len(arr)%2 == 0 && i == (len(arr))/2-1 {
+			medianFinal = (arr[i] + arr[i+1]) / 2
+		} else if len(arr)%2 != 0 && i == (len(arr))/2 {
 			medianFinal = arr[i]
 		}
 	}
