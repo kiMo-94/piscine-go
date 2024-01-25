@@ -36,6 +36,13 @@ func main() {
 
 func IsPowerOf2(arr []int) {
 	boolT, boolF := "true", "false"
+	if arr[0] == 1 {
+		for _, char := range boolT {
+			// fmt.Printf("arr[i] is: %v\n", arr[0])
+			z01.PrintRune(char)
+		}
+		z01.PrintRune('\n')
+	}
 	for arr[0] > 1 {
 
 		if arr[0]%2 == 0 {
